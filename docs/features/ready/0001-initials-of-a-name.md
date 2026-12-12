@@ -45,6 +45,10 @@ at whitespace; an empty or blank name gives an empty string.
 - **WHEN** `initials('   ')` is called
 - **THEN** it returns `''`
 
+## Stop conditions
+
+None beyond the general ones.
+
 ## Owner checklist
 
 None.

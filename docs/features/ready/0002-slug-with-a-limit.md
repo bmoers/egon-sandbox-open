@@ -50,6 +50,10 @@ hyphen at its end; without `max` the slug is as long as it is today.
 `contracts/api.md` says version 2 and that `slugify(title, max)` cuts the slug to at most `max`
 characters.
 
+## Stop conditions
+
+None beyond the general ones.
+
 ## Owner checklist
 
 None.
