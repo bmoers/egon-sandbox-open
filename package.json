@@ -1,0 +1,8 @@
+{
+  "name": "egon-sandbox-open",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

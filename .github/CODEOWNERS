@@ -1,0 +1,6 @@
+# The agent configuration and the contract need the owner.
+.claude/ @bmoers
+CLAUDE.md @bmoers
+AGENTS.md @bmoers
+.mcp.json @bmoers
+/contracts/ @bmoers
