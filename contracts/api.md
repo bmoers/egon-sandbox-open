@@ -1,3 +1,3 @@
 # Contract
 
-Version 1. `slugify(title)` returns the slug of a title.
+Version 2. `slugify(title, max)` returns the slug of a title, cut to at most `max` characters.
