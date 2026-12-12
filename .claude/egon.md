@@ -9,9 +9,10 @@ paths:
 test_env: none
 commands:
   setup: ""
-  verify: npm test
+  verify: grep -q '^GREETING=hello' .env && npm test
 merge: auto-unprotected
 required_checks: [ci]
+local_env: [.env]
 identity: app
 language: en
 permission_mode: auto
