@@ -8,8 +8,8 @@ paths:
   design: off
 test_env: none
 commands:
-  setup: ""
-  verify: grep -q '^GREETING=hello' .env && npm test
+  setup: bun install --frozen-lockfile
+  verify: grep -q '^GREETING=hello' .env && bun test
 merge: auto-unprotected
 required_checks: [ci]
 local_env: [.env]
@@ -29,5 +29,6 @@ limits:
   answer_hours: 24
 ---
 
-A test bed of egon for a base without protection (FR 0019): plain Node.js, no dependencies.
+A test bed of egon for a base without protection (FR 0019), run on Bun (FR 0022): `bun test`
+runs the tests, which use `node:test`; the one dependency is `@types/bun`.
 Keep every change as small as the FR allows.
