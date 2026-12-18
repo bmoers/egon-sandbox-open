@@ -5,7 +5,7 @@ origin: owner
 depends_on: []
 touches: [src/mirror.js, test/mirror.test.js]
 new_dependencies: {}
-ready_by: bmoers
+ready_by: someone-else
 ---
 
 # A text mirrored
