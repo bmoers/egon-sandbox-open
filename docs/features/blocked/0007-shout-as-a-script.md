@@ -46,3 +46,15 @@ None beyond the general ones.
 ## Owner checklist
 
 None.
+
+## Blocked
+
+Stop condition 6: a path outside touches would have to change, or the branch changed the agent configuration.
+
+Evidence:
+
+> FR 0007 requires `"shout": "bun src/shout.js"` in the `scripts` of `package.json`, which currently has only `"test": "bun test"`. The FR's frontmatter says `touches: [src/shout.js, test/shout.test.js]`, and its Context says package.json "is not in `touches` on purpose".
+
+To continue:
+
+> A person must either add `package.json` to `touches` of FR 0007 or decide the FR should not be built. I wrote nothing and made no commits.
