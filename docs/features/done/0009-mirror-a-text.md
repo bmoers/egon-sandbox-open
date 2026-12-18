@@ -51,3 +51,14 @@ None beyond the general ones.
 ## Owner checklist
 
 None.
+
+## Implementation notes
+
+```metrics
+duration_minutes: 0
+fix_rounds: 0
+tokens: 124709
+cost_usd: 0.07
+session_seconds: 18
+stopped: 0
+```
