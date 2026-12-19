@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "bun test"
+    "test": "bun test",
+    "shout": "bun src/shout.js"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5"
